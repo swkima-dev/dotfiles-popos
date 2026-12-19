@@ -102,16 +102,4 @@ return {
       -- client.server_capabilities.semanticTokensProvider = nil
     end,
   },
-  lspconfig["rust_analyzer"].setup({
-  -- your stuff
-
-  settings = {
-    ["rust-analyzer"] = {
-      check = {
-        command = "clippy",
-        -- extra_args = { --[[ ... ]] },
-      },
-    },
-  },
-})
 }
